@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.9](https://github.com/linz/action-setup-node/compare/v1.0.8...v1.0.9) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#39](https://github.com/linz/action-setup-node/issues/39)) ([edb2321](https://github.com/linz/action-setup-node/commit/edb2321b1d505b978e50a21e7ec16c240e91a775))
+
 ## [1.0.8](https://github.com/linz/action-setup-node/compare/v1.0.7...v1.0.8) (2026-10-22)
 
 
