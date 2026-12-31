@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.9](https://github.com/linz/action-setup-node/compare/v1.0.8...v1.0.9) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#39](https://github.com/linz/action-setup-node/issues/39)) ([edb2321](https://github.com/linz/action-setup-node/commit/edb2321b1d505b978e50a21e7ec16c240e91a775))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.1 ([#41](https://github.com/linz/action-setup-node/issues/41)) ([5acc9c6](https://github.com/linz/action-setup-node/commit/5acc9c6c06bd48b808261635fab04d8b485573d0))
+* **deps:** bump googleapis/release-please-action from 5.0.1 to 5.0.3 ([#42](https://github.com/linz/action-setup-node/issues/42)) ([1582751](https://github.com/linz/action-setup-node/commit/1582751e51fb3c0581d37045f0942e546be2d5c8))
+
 ## [1.0.8](https://github.com/linz/action-setup-node/compare/v1.0.7...v1.0.8) (2026-10-22)
 
 
